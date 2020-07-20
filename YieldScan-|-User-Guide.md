@@ -84,10 +84,48 @@ The account that you select in this step is where your rewards will be deposited
 
 ## Existing nominators
 
-```
-TODO: Explain how to bond, unbond, change nominations, change payment destination, etc.
-```
+- The overview tab serves as you staking dashboard and monitor. Here you can see your:
+    - Active validators
+    - Estimated returns per era
+    - Your past earnings for 84 eras
+    - Staked amount (a.k.a. bonded amount)
+    - Unlocking amount (a.k.a. unbonding amount)
 
+![Overview tab](https://i.ibb.co/ctCQ80S/Screenshot-2020-07-20-at-7-11-58-PM.png)
+
+- You can bond more funds by clicking the "+" sign on the left-most card which says "Staked" and displayed you currently staked (or bonded) amount. This opens a opens a popup as shown below:
+
+![Bond more funds popup](https://i.ibb.co/p2NtBKx/Screenshot-2020-07-20-at-7-12-30-PM.png)
+
+- Simply enter the amount you by which you want to increase your stake and click confirm.
+
+- For unbonding funds, you can click on the "-" sign on the left-most card which says "Staked" and displayed you currently staked (or bonded) amount. This opens a opens a popup as shown below:
+
+![Unbond funds popup](https://i.ibb.co/XZw4cLq/Screenshot-2020-07-20-at-7-12-45-PM.png)
+
+- Simply enter the amount you by which you want to decrease your stake and click confirm.
+
+- For changing your nominations, simply click on the "Edit Validators" button and it will open the following popup:
+
+![Change nominations popup](https://i.ibb.co/529PMNx/Screenshot-2020-07-20-at-7-13-38-PM.png)
+
+- Click on the candidate validators on the left half of the popup to select them. The right half of the popup displays your selections. Once satisfied with your selection validators, simply click the "Confirm Edit" button to change your nominations.
+
+- For changing your rewards destination, click on the "Payment destination" button on the right-most card which says "Earnings". This will open up the following popup:
+
+#### Case 1 - If you want to set "Compound Rewards" to "Yes"
+
+![Payment destination popup - compounding on](https://i.ibb.co/LgGFSMt/Screenshot-2020-07-20-at-7-13-01-PM.png)
+
+- Simply, click the update button to make the change.
+
+#### Case 2 - If you want to set "Compound Rewards" to "No"
+
+![Payment destination popup - compounding off](https://i.ibb.co/R45SC4P/Screenshot-2020-07-20-at-7-13-10-PM.png)
+
+- Here, you have the option to choose between **Stash** and **Controller**. If you don't understand these terms then simply select **stash**.
+
+- If you understand the concept of **Stash** and **Controller** and plan to use distinct **Stash** and **Controller** accounts, choose the option that you prefer and click update.
 
 
 ## Validators
