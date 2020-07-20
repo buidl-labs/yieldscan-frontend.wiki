@@ -130,12 +130,38 @@ The account that you select in this step is where your rewards will be deposited
 
 ## Validators
 
-```
-TODO: Explain how to edit their profiles.
-```
+For validators that want to edit their off-chain information on our platform:
+
+### Step 1 - Open your profile on YieldScan
+
+To open your profile, there are 2 ways:
+
+1. Either simply visit `https://yieldscan.onrender.com/validator-profile/<insert-your-address>`.
+2. Visit https://yieldscan.onrender.com/validators to find your node and click on "View profile". This will open your profile in a new tab.
+
+### Step 2 - Authentication with PolkadotJS wallet
+
+- Ensure that you have the account, whose info you want to edit, already imported to your browser extension.
+- Connect your wallet either by clicking the "Connect wallet" button on the navbar or by clicking the text below the display name which reads "Own this profile? Connect Wallet now to verify". This will open a popup for connecting to PolkadotJS wallet.
+- Click on "Connect my wallet". This will pull all your accounts from the PolkadotJS extension.
+- Select the account for which you want to update the information and simply click on the text below the display name which reads "Edit profile".
+- You can add, remove or update team members info and add a short bio for your account.
 
 ## Council members
 
-```
-TODO: Explain how to edit their profiles.
-```
+For council members that want to edit their off-chain information on our platform:
+
+### Step 1 - Open your profile on YieldScan
+
+To open your profile, there are 2 ways:
+
+1. Either simply visit `https://yieldscan.onrender.com/council-member-profile/<insert-your-address>`.
+2. Visit https://yieldscan.onrender.com/council-members to find your account and click on "View profile". This will open your profile in a new tab.
+
+### Step 2 - Authentication with PolkadotJS wallet
+
+- Ensure that you have the account, whose info you want to edit, already imported to your browser extension.
+- Connect your wallet either by clicking the "Connect wallet" button on the navbar or by clicking the text below the display name which reads "Own this profile? Connect Wallet now to verify". This will open a popup for connecting to PolkadotJS wallet.
+- Click on "Connect my wallet". This will pull all your accounts from the PolkadotJS extension.
+- Select the account for which you want to update the information and simply click on the text below the display name which reads "Edit profile".
+- You can add, remove or update team members info and add a short bio for your account.
