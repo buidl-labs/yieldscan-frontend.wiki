@@ -8,8 +8,8 @@
 
 ### On-chain inputs
 
-- Total era points for given era ( `net_points` )
-- Era points for given validator in that era ( `points` )
+- Average for previous 4 era's total era points ( `net_points` )
+- Average of era points for given validator pool till now ( `points` )
 - Total rewards (in KSM) for given era ( `net_rewards` )
 - Commission for given validator in % ( `commission` )
 - Total stake on the validator in KSM ( `total_stake` )
@@ -21,21 +21,14 @@
 - Expected Yield in % ( `expected_yield` )
 
 ## Logic
----
 
-```
-TODO: Update the pool_reward calculation logic
-```
-
-First, we calculate the `pool_reward` for each suggested/selected validator in the given era:
+First, we calculate the `expected_pool_reward` for each suggested/selected validator in the given era:
 
 ```
 expected_pool_reward = ( points / net_points ) * net_rewards
 ```
 
-The `expected_pool_reward` is determined for the past 4 eras for each validator and summed up. Let's call it `summation_pool_reward`.
-
----
+The `expected_pool_reward` is determined for each validator and summed up. Let's call it `summation_pool_reward`.
 
 Next, we determine the fraction of the pool which the user will hold if they stake `stake_amount` KSM on given validator. Let's call this fraction `user_stake_fraction`.
 
