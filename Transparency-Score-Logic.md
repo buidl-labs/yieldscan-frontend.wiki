@@ -78,4 +78,4 @@ Info about team members and bio becomes somewhat game-able and is less reliable 
 1. 0 points → No badge
 2. 0 < 200 points → good transparency badge
 3. 200 < 330 points → excellent transparency badge
-4. 400 points → best transparency badge
+4. 400 points → supreme transparency badge
